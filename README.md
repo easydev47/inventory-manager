@@ -22,7 +22,7 @@ Technologies Used
 
 How to Run
 
-1. Make sure Python 3 is installed.
+1. Make sure Pydroid 3 is installed.
 2. Download "inventory_manager.py".
 3. Run the program:
 inventory_manager.py
