@@ -3,7 +3,7 @@ import json
 products = []
 
 
-# 1st
+
 def add_product():
     name = input('Enter product name: ').title().strip()
     if name.strip() == '' :
